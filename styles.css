@@ -2,14 +2,14 @@
     font-family: sans-serif;
     text-align: center;
   }
-    
+
   .excalidraw-wrapper {
     height: 100%;
     margin: 0px;
     background-color: var(--background-primary);
     position:relative;
   }
-  
+
   .context-menu-option__shortcut {
       background-color: transparent !important;
   }
@@ -121,7 +121,7 @@ li[data-testid] {
   box-shadow: 0 !important;
   background-color: transparent !important;
   overflow-y: auto !important;
-} 
+}
 
 .excalidraw .popover {
   position: fixed !important;
@@ -175,6 +175,7 @@ li[data-testid] {
 .excalidraw-scriptengine-install .modal {
   max-height:90%;
   width: auto;
+  position: relative;
 }
 
 .excalidraw-prompt-center {
@@ -305,7 +306,7 @@ textarea.excalidraw-wysiwyg {
   -webkit-box-shadow: none;
   -moz-box-shadow: none;
   box-shadow: none;
-  border-radius: 0;  
+  border-radius: 0;
 }
 
 .is-tablet .excalidraw button,
@@ -682,7 +683,7 @@ hr.excalidraw-setting-hr {
   }
 }
 
-/* 
+/*
 //https://github.com/zsviczian/obsidian-excalidraw-plugin/issues/1456
 .canvas-node:not(.is-editing):has(.excalidraw-canvas-immersive) {
   ::-webkit-scrollbar,
@@ -778,7 +779,7 @@ img.excalidraw-cropped-pdfpage,
   opacity: 0;
 }
 
-.popover .excalidraw-svg {  
+.popover .excalidraw-svg {
   width: 100%;
   max-width: inherit;
   height: 100%;
@@ -954,7 +955,7 @@ textarea.excalidraw-wysiwyg, .excalidraw input {
   margin-bottom: 2em;
   min-width: 18rem;
   position: sticky;
-  top: 1rem;
+  top: 2rem;
   margin-right: 1rem;
   margin-left: 1rem;
 }
@@ -1056,8 +1057,16 @@ textarea.excalidraw-wysiwyg, .excalidraw input {
   display: none;
 }
 
+.excalidraw-scriptengine-install .modal-header {
+  margin: 0;
+}
+
 .excalidraw-scriptengine-install .modal-close-button {
   z-index: 9999;
+  position: sticky;
+  top: 0;
+  left: 100%;
+  width: min-content;
 }
 
 .excalidraw .undo-redo-buttons button {
